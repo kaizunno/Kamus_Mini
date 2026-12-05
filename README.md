@@ -23,9 +23,9 @@ Aplikasi menggunakan dua buah HashMap. Pada arah Inggris ke Indonesia, key beris
 
 Data kosakata disimpan sebagai daftar pasangan kata di kelas KamusData, berisi 155 pasangan yang beragam, mulai dari alam, hewan, anggota keluarga, kata kerja, kata sifat, warna, makanan, hingga benda sehari-hari. Dari daftar itulah kedua HashMap dibentuk, dan setiap kata dipastikan unik agar tidak ada entri yang tertimpa. Saat objek KamusMini dibuat, jumlah entri diperiksa dan harus minimal 100. Jika tidak terpenuhi, program akan menghentikan proses dengan pesan kesalahan.
 
- 
+
+## Struktur Proyek
 ``` text
-Struktur Proyek
 KamusMini/
 ├── src
 │   ├── KosaKataTidakDitemukanException.java  # custom exception
