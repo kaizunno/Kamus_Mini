@@ -29,10 +29,10 @@ Data kosakata disimpan sebagai daftar pasangan kata di kelas KamusData, berisi 1
 KamusMini/
 ├── src
 │   ├── KosaKataTidakDitemukanException.java  # custom exception
-│   ├── KamusData.java                        # data kosakata \\\\\\\\\\\\\\\& pembuat HashMap
+│   ├── KamusData.java                        # data kosakata
 │   ├── KamusMini.java                        # logika terjemahan
-│   └── KamusGUI.java                         # antarmuka Swing + main()
-├── screenshots/                              # tangkapan layar
+│   └── KamusGUI.java                         # UI
+├── screenshots/                              # Screenshot
 └── README.md
 ```
 
