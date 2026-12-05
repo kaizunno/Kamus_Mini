@@ -9,6 +9,7 @@ Kamus Mini Inggris-Indonesia adalah aplikasi sederhana yang menerapkan hashmap u
 dengan tampilan ui yang terinspirasi dari livery helm pembalap formula 1 bernama "george russell" sebagai referensi (pengembangan ui dibantu oleh AI)
 
 
+
 ## Tujuan
 
 * Menerapkan `java.util.HashMap<String, String>` untuk pencarian kata cepat (rata-rata O(1)).
@@ -19,6 +20,7 @@ dengan tampilan ui yang terinspirasi dari livery helm pembalap formula 1 bernama
 ## Penerapan HashMap
 
 Aplikasi menggunakan dua buah HashMap. Pada arah Inggris ke Indonesia, key berisi kata bahasa Inggris dan value berisi artinya dalam bahasa Indonesia. Pada arah Indonesia ke Inggris, key berisi kata bahasa Indonesia dan value berisi padanannya dalam bahasa Inggris. Dengan dua map terpisah, pencarian di kedua arah sama-sama cepat tanpa perlu menelusuri seluruh data.
+
 Data kosakata disimpan sebagai daftar pasangan kata di kelas KamusData, berisi 155 pasangan yang beragam, mulai dari alam, hewan, anggota keluarga, kata kerja, kata sifat, warna, makanan, hingga benda sehari-hari. Dari daftar itulah kedua HashMap dibentuk, dan setiap kata dipastikan unik agar tidak ada entri yang tertimpa. Saat objek KamusMini dibuat, jumlah entri diperiksa dan harus minimal 100. Jika tidak terpenuhi, program akan menghentikan proses dengan pesan kesalahan.
 
  
